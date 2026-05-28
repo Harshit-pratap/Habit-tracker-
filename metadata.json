@@ -1,0 +1,6 @@
+{
+  "name": "Daily Habit Tracker",
+  "description": "A polished, offline-first daily habit and routine tracker with customizable reminders and dark mode support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

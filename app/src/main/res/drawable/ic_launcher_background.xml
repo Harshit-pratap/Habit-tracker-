@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Sophisticated diagonal linear gradient for our luxury branding -->
+    <path
+        android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="108"
+                android:endY="108">
+                <!-- Cyan-teal start -->
+                <item android:offset="0.0" android:color="#00838F" />
+                <!-- Deep Indigo-blue end -->
+                <item android:offset="1.0" android:color="#0D47A1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle elegant inner star glow mesh -->
+    <path
+        android:fillColor="#15FFFFFF"
+        android:pathData="M54,0 L56,40 L96,40 L60,54 L80,94 L54,64 L28,94 L48,54 L12,40 L52,40 Z" />
+        
+</vector>
